@@ -1,0 +1,380 @@
+/* -------- Media Queries for Topbar -------- */
+@media (max-width: 768px) {
+    .topbar-info {
+        display: none !important;
+    }
+
+    .social-link {
+        display: none !important;
+    }
+
+    .topbar .container {
+        justify-content: center;
+        padding: 10px 15px;
+    }
+
+    .topbar {
+        min-height: 80px;
+    }
+
+    .logo-bg {
+        padding: 6px;
+    }
+}
+
+@media (max-width: 576px) {
+    .topbar {
+        min-height: 70px;
+    }
+
+    .topbar .container {
+        padding: 8px 10px;
+    }
+
+    .logo-bg img {
+        max-width: 140px;
+    }
+}
+
+@media (min-width: 992px) {
+    .topbar-info {
+        display: flex;
+    }
+
+    .social-link {
+        display: flex;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .topbar-info {
+        display: none;
+    }
+
+    .social-link {
+        display: none;
+    }
+
+    .topbar .container {
+        justify-content: center;
+    }
+}
+
+/* ---------- Media Queries for Navbar ---------- */
+@media (max-width: 991px) {
+    .main-nav {
+        width: 90%;
+        top: 80px;
+        padding: 12px 0;
+    }
+
+    .main-nav.sticky {
+        top: 20px;
+        padding: 10px 0;
+    }
+
+    .navbar-collapse {
+        background: white;
+        border-radius: 10px;
+        margin-top: 10px;
+        padding: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery-dropdown {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        background: transparent;
+        border: none;
+        padding: 0;
+        margin-left: 20px;
+    }
+
+    .gallery-dropdown .dropdown-item {
+        padding: 10px 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        width: 95%;
+        top: 70px;
+    }
+
+    .btn-wrapper::before {
+        display: none;
+    }
+
+    .quote-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+
+/* ---------- Media Queries for Slider ---------- */
+@media (max-width: 1200px) {
+    .custom-caption h1 {
+        font-size: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-slider {
+        height: 70vh;
+    }
+
+    .hero-slider .carousel-item {
+        height: 70vh;
+    }
+
+    .custom-caption h1 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .welcome-line {
+        font-size: 18px;
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+    }
+
+    .slider-btn-main {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+
+    .slider-bottom-controls {
+        right: 20px;
+    }
+
+    .slider-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-slider {
+        height: 60vh !important;
+    }
+
+    .hero-slider .carousel-item {
+        height: 60vh !important;
+    }
+
+    .custom-caption h1 {
+        font-size: 36px !important;
+    }
+
+    .welcome-line {
+        font-size: 16px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .slider-bottom-controls {
+        display: none !important;
+    }
+}
+
+
+/* ---------- Media Queries for About ---------- */
+@media (max-width: 992px) {
+    .about {
+        padding: 80px 0 !important;
+    }
+
+    .about .about-text .title {
+        font-size: 3rem !important;
+    }
+
+    .about-img-wrapper {
+        margin-top: 50px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .about {
+        padding: 60px 0;
+    }
+
+    .about .about-text .title {
+        font-size: 2.5rem;
+    }
+
+    .about .about-text .sub-title {
+        font-size: 1rem;
+        margin: 25px 0 30px;
+    }
+
+    .about-btn {
+        padding: 14px 35px;
+        font-size: 1rem;
+    }
+}
+
+
+/* ---------- Media Queries for Client ---------- */
+@media (max-width: 992px) {
+    .our-client {
+        padding: 80px 0;
+    }
+
+    .client-title {
+        font-size: 2.8rem;
+    }
+
+    .client-card {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .our-client {
+        padding: 60px 0;
+    }
+
+    .client-title {
+        font-size: 2.2rem;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+    }
+
+    .client-icon-wrapper {
+        width: 80px;
+        height: 80px;
+    }
+
+    .client-icon {
+        font-size: 2rem;
+    }
+
+    .client-name {
+        font-size: 1.2rem;
+    }
+
+    .client-btn {
+        padding: 12px 28px;
+        font-size: 1rem;
+    }
+}
+
+
+/* ---------- Media Queries for Turban Swiper ---------- */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    .swiper-slide img {
+        height: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-swiper {
+        padding: 60px 0 100px;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .heroSwiper {
+        padding: 0 10px 80px;
+    }
+
+    .swiper-slide img {
+        height: 400px;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        width: 48px;
+        height: 48px;
+        display: none;
+    }
+
+    .turban-gallery {
+        margin-bottom: 50px;
+    }
+
+    .turban-gallery h2 {
+        font-size: 2.5rem;
+    }
+
+    .gallery-info {
+        margin-top: 50px;
+    }
+
+    .view-all {
+        padding: 16px 32px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .swiper-slide img {
+        height: 300px;
+    }
+
+    .turban-gallery h2 {
+        font-size: 2rem;
+    }
+
+    .view-all {
+        padding: 14px 28px;
+        font-size: 0.9rem;
+    }
+}
+
+.swiper-slide {
+    animation: slideLoad 0.6s ease-out forwards;
+}
+
+
+
+
+/* ---------- Media Queries for Footer ---------- */
+@media (max-width: 992px) {
+    .footer {
+        padding-top: 50px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-about,
+    .footer-links-container,
+    .footer-contact-container,
+    .footer-form-container {
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding-top: 40px;
+    }
+
+    .footer-title {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+
+    .footer-form {
+        padding: 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 40px;
+        padding: 20px 0;
+    }
+}
